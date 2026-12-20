@@ -1,0 +1,8 @@
+{
+  "scope": "反例轨迹确定性重放器，在有界计数器状态机上依次施加动作序列并验证是否复现目标违背状态。",
+  "domain": "初始值、3 步动作序列（+1/-1/noop/illegal）与目标边界共 32 组轨迹重放验证。",
+  "mutant": [
+    "    let reproduced = cur < 0 || cur > limit;",
+    "    let reproduced = cur > limit;"
+  ]
+}
