@@ -1,6 +1,6 @@
 # k-verify-replay
 
-K0865 · 反例轨迹重放 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0865 · 反例轨迹重放 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 反例轨迹确定性重放器，在有界计数器状态机上依次施加动作序列并验证是否复现目标违背状态。
 
@@ -11,7 +11,7 @@ K0865 · 反例轨迹重放 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_replay;`：
 
 ```sh
-k add kense-labs/k-verify-replay --version "^0.1.0"
+k add kense-labs/k-verify-replay --version "^0.1.1"
 k lock
 k audit
 ```
