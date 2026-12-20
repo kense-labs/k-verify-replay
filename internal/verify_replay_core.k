@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_replay_core;
 
 import std;
 

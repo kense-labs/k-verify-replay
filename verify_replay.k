@@ -1,7 +1,7 @@
 namespace verify_replay;
 
 import std;
-import .internal.core;
+import .internal.verify_replay_core;
 
 struct ReplayOut {
     ok:         bool = false,
@@ -23,7 +23,7 @@ fn replay_trace(init_val: i64, limit: i64, ops: const i64[:]) -> ReplayOut {
     }
     var cur = init_val;
     for i in 0..ops.len {
-        let nxt, valid = core::apply_op(cur, ops[i]);
+        let nxt, valid = verify_replay_core::apply_op(cur, ops[i]);
         if !valid {
             return ReplayOut { ok: false, rc: 2, final_val: cur, reproduced: false };
         }
