@@ -10,5 +10,8 @@ fn main() {
     let e = verify_replay::replay_trace(0, 3, bad_ops[..]);
     assert(!e.ok && e.rc == 2);
     assert(verify_replay::replay_diagnostic(e.rc) == "illegal_trace_action");
+    assert(verify_replay::replay_diagnostic(99) == "unknown_error");
+    let e1 = verify_replay::replay_trace(0, 0, ops[..]);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
