@@ -10,14 +10,14 @@ struct ReplayOut {
     reproduced: bool = false,
 }
 
-fn replay_diagnostic(rc: i64) -> const u8[:] {
+inline fn replay_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_trace_or_limit"; }
     if rc == 2 { return "illegal_trace_action"; }
     return "unknown_error";
 }
 
-fn replay_trace(init_val: i64, limit: i64, ops: const i64[:]) -> ReplayOut {
+inline fn replay_trace(init_val: i64, limit: i64, ops: const i64[:]) -> ReplayOut {
     if limit <= 0 || ops.len == 0 {
         return ReplayOut { ok: false, rc: 1, .. };
     }
